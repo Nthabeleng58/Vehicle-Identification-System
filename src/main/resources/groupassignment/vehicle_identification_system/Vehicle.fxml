@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="groupassignment.vehicle_identification_system.controller.VehicleController">
+
+    <TableView fx:id="table">
+        <columns>
+            <TableColumn fx:id="colId" text="ID"/>
+            <TableColumn fx:id="colReg" text="Reg No"/>
+            <TableColumn fx:id="colMake" text="Make"/>
+            <TableColumn fx:id="colModel" text="Model"/>
+            <TableColumn fx:id="colYear" text="Year"/>
+        </columns>
+    </TableView>
+
+</VBox>
